@@ -6,6 +6,7 @@ import lombok.experimental.SuperBuilder;
 import org.springframework.data.annotation.Id;
 
 import java.io.Serializable;
+import java.util.List;
 
 @Data
 @SuperBuilder(toBuilder = true)
@@ -16,4 +17,5 @@ public class TestCaseConfiguration implements Serializable {
   private boolean ravIncluded;
   private ManifestExpansion manifestExpansion;
   private boolean executeInvalidTestCases;
+  private List<DraftValueSetOverride> draftValueSetOverrides;
 }
