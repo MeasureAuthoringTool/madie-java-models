@@ -1,7 +1,7 @@
 package gov.cms.madie.models.common;
 
 import lombok.*;
-import lombok.experimental.SuperBuilder;
+import lombok.SuperBuilder;
 
 import java.util.List;
 
