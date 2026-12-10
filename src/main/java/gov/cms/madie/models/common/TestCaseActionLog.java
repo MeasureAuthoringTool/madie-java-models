@@ -2,6 +2,7 @@ package gov.cms.madie.models.common;
 
 import lombok.*;
 import lombok.SuperBuilder;
+import org.springframework.data.mongodb.core.mapping.Document;
 
 import java.util.List;
 
@@ -10,6 +11,7 @@ import java.util.List;
 @NoArgsConstructor
 @EqualsAndHashCode(callSuper = true)
 @ToString(callSuper = true)
+@Document("testCaseActionLog")
 public class TestCaseActionLog extends ActionLog {
 
   private String measureId;
